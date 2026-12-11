@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+type: software
+message: "If you use ai-hallucination-research in research, benchmarks, or production documentation, please cite it as below."
+title: "ai-hallucination-research"
+abstract: "Empirical Analysis of AI-Induced Dependency Hallucinations"
+authors:
+  - family-names: "Salmi"
+    given-names: "Fabrizio"
+    alias: "fabriziosalmi"
+repository-code: "https://github.com/fabriziosalmi/ai-hallucination-research"
+url: "https://github.com/fabriziosalmi/ai-hallucination-research"
+license: "MIT"
+keywords:
+  - "ai-safety"
+  - "hallucination"
+  - "llm"
+  - "research"
+  - "supply-chain-security"
+  - "llm-security"
+  - "astro"
+  - "artificial-intelligence"
+  - "developer-tools"
+  - "cybersecurity"
+  - "security-tooling"
+  - "open-source"
